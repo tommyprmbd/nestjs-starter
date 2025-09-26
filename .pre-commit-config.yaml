@@ -1,0 +1,9 @@
+default_install_hook_types: [commit-msg]
+
+repos:
+  - repo: https://github.com/jorisroovers/gitlint
+    rev: v0.19.1
+    hooks:
+      - id: gitlint
+        stages: [commit-msg]
+        entry: gitlint --msg-filename
