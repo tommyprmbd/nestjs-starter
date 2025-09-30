@@ -1,4 +1,4 @@
-import { Email } from '../../../../../src/app/modules/user/value-objects/email.vo';
+import { Email } from '../../../../../../src/app/modules/user/domain/value-objects/email.vo';
 
 describe('Email Value Object', () => {
   it('should be defined', () => {

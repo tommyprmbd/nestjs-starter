@@ -1,7 +1,7 @@
-import { Email } from '../../../../../src/app/modules/user/value-objects/email.vo';
-import { FullName } from '../../../../../src/app/modules/user/value-objects/full-name.vo';
-import { Password } from '../../../../../src/app/modules/user/value-objects/password.vo';
-import { User } from '../../../../../src/app/modules/user/entities/user.entity';
+import { Email } from '../../../../../../src/app/modules/user/domain/value-objects/email.vo';
+import { FullName } from '../../../../../../src/app/modules/user/domain/value-objects/full-name.vo';
+import { Password } from '../../../../../../src/app/modules/user/domain/value-objects/password.vo';
+import { User } from '../../../../../../src/app/modules/user/domain/entities/user.entity';
 
 describe('User Entity', () => {
   const buildUser = (overrides: Partial<{ email: Email; password: Password; fullName: FullName }> = {}) => {

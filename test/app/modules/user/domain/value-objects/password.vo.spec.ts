@@ -1,4 +1,4 @@
-import { Password } from '../../../../../src/app/modules/user/value-objects/password.vo';
+import { Password } from '../../../../../../src/app/modules/user/domain/value-objects/password.vo';
 
 describe('Password Value Object', () => {
   const validPassword = 'StrongP@ssw0rd!';

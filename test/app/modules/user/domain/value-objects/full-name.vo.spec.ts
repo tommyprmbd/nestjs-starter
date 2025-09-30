@@ -1,4 +1,4 @@
-import { FullName } from '../../../../../src/app/modules/user/value-objects/full-name.vo';
+import { FullName } from '../../../../../../src/app/modules/user/domain/value-objects/full-name.vo';
 
 describe('FullName Value Object', () => {
   it('should be defined', () => {
