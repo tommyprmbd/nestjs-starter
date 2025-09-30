@@ -4,4 +4,10 @@ export class BaseEntity {
   protected addDomainEvent(event: unknown): void {
     this.domainEvents.push(event);
   }
+
+  public pullDomainEvents(): Array<unknown> {
+    const events = [...this.domainEvents];
+    this.domainEvents = [];
+    return events;
+  }
 }
