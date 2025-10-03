@@ -4,8 +4,9 @@ import { User } from '../../domain/entities/user.entity';
 import { Email } from '../../domain/value-objects/email.vo';
 import { Password } from '../../domain/value-objects/password.vo';
 import { FullName } from '../../domain/value-objects/full-name.vo';
+import { ICommandHandler } from 'src/domain/commands/command.handler';
 
-export class RegisterUserCommandHandler {
+export class RegisterUserCommandHandler implements ICommandHandler {
   constructor(private readonly repository: UserRepositoryPort) {}
 
   async execute(command: RegisterUserCommand): Promise<void> {
